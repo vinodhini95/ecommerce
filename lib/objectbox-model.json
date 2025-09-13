@@ -1,0 +1,206 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:1430444770093028251",
+      "lastPropertyId": "3:2790595269384798499",
+      "name": "Favourite",
+      "properties": [
+        {
+          "id": "1:4142221043915806088",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:7439978594115023274",
+          "name": "productApiId",
+          "type": 6,
+          "flags": 40,
+          "indexId": "1:5938083671897043473"
+        },
+        {
+          "id": "3:2790595269384798499",
+          "name": "createdAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:3880918206443130598",
+      "lastPropertyId": "9:7051879144724585",
+      "name": "Product",
+      "properties": [
+        {
+          "id": "1:3860618885513977218",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:9079694233678559410",
+          "name": "apiId",
+          "type": 6
+        },
+        {
+          "id": "3:1528783708145519006",
+          "name": "userId",
+          "type": 6
+        },
+        {
+          "id": "4:5513052453742420115",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "5:166151721934161395",
+          "name": "body",
+          "type": 9
+        },
+        {
+          "id": "6:8658737087238770170",
+          "name": "sellerName",
+          "type": 9
+        },
+        {
+          "id": "7:5913368686322833214",
+          "name": "imageUrl",
+          "type": 9
+        },
+        {
+          "id": "8:6099734022470881283",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "9:7051879144724585",
+          "name": "updatedAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:889712777701757668",
+      "lastPropertyId": "9:1496235900799463996",
+      "name": "Review",
+      "properties": [
+        {
+          "id": "1:7910626918107614413",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:8915522545984085934",
+          "name": "apiId",
+          "type": 6
+        },
+        {
+          "id": "3:1470615468083088855",
+          "name": "postId",
+          "type": 6
+        },
+        {
+          "id": "4:4438233024195948913",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "5:4993847371577785127",
+          "name": "email",
+          "type": 9
+        },
+        {
+          "id": "6:7816290011598993469",
+          "name": "body",
+          "type": 9
+        },
+        {
+          "id": "7:8152521962917135222",
+          "name": "isLocal",
+          "type": 1
+        },
+        {
+          "id": "8:1327356793597218291",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "9:1496235900799463996",
+          "name": "updatedAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "4:7410895871357685872",
+      "lastPropertyId": "9:2290899270497771708",
+      "name": "User",
+      "properties": [
+        {
+          "id": "1:6515307686257045894",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:4955944333469690979",
+          "name": "apiId",
+          "type": 6
+        },
+        {
+          "id": "3:7556406415265193079",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "4:2515585411724510829",
+          "name": "username",
+          "type": 9
+        },
+        {
+          "id": "5:2619082272906611037",
+          "name": "email",
+          "type": 9
+        },
+        {
+          "id": "6:3487569208790927116",
+          "name": "phone",
+          "type": 9
+        },
+        {
+          "id": "7:266672977454764138",
+          "name": "website",
+          "type": 9
+        },
+        {
+          "id": "8:4315184630442090375",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "9:2290899270497771708",
+          "name": "updatedAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "4:7410895871357685872",
+  "lastIndexId": "1:5938083671897043473",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
